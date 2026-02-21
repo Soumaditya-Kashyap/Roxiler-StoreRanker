@@ -187,7 +187,7 @@ Normal users can self-register at `/register`. Store owners and admins must be c
 
 | Field    | Rule                                                              |
 |----------|-------------------------------------------------------------------|
-| Name     | Minimum 20 characters, maximum 60 characters                     |
+| Name     | Minimum 2 characters, maximum 60 characters                     |
 | Email    | Must be a valid email format                                      |
 | Password | 8 to 16 characters, at least one uppercase letter, at least one special character |
 | Address  | Maximum 400 characters                                            |
