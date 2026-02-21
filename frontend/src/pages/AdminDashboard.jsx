@@ -285,7 +285,7 @@ function AddUserModal({ onClose, onSuccess }) {
         {message && <div className="message error">{message}</div>}
         <form onSubmit={handleSubmit}>
           <div className="form-group">
-            <label>Name (20-60 characters)</label>
+            <label>Name (2-15 characters)</label>
             <input type="text" name="name" value={form.name} onChange={handleChange} />
             {errors.name && <p className="error-text">{errors.name}</p>}
           </div>

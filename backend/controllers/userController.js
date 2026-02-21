@@ -42,8 +42,8 @@ const createUser = async (req, res) => {
   if (!name || !email || !password || !address || !role) {
     return res.status(400).json({ message: 'All fields are required.' });
   }
-  if (name.length < 20 || name.length > 60) {
-    return res.status(400).json({ message: 'Name must be 20-60 characters.' });
+  if (name.length < 2 || name.length > 15) {
+    return res.status(400).json({ message: 'Name must be 2-15 characters.' });
   }
   if (address.length > 400) {
     return res.status(400).json({ message: 'Address must be at most 400 characters.' });

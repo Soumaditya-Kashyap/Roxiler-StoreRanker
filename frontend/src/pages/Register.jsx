@@ -58,7 +58,7 @@ export default function Register() {
         {message.text && <div className={`message ${message.type}`}>{message.text}</div>}
 
         <div className="form-group">
-          <label>Name (20-60 characters)</label>
+            <label>Name (2-15 characters)</label>
           <input
             type="text"
             name="name"

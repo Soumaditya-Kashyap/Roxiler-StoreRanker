@@ -1,7 +1,7 @@
 export function validateName(name) {
   if (!name) return 'Name is required.';
-  if (name.length < 20) return 'Name must be at least 20 characters.';
-  if (name.length > 60) return 'Name must be at most 60 characters.';
+  if (name.length < 2) return 'Name must be at least 2 characters.';
+  if (name.length > 15) return 'Name must be at most 15 characters.';
   return '';
 }
 

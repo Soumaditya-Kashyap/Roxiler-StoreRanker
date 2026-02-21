@@ -6,7 +6,7 @@ USE storeranker;
 
 CREATE TABLE users (
   id         INT AUTO_INCREMENT PRIMARY KEY,
-  name       VARCHAR(60)  NOT NULL,
+  name       VARCHAR(15)  NOT NULL,
   email      VARCHAR(100) NOT NULL UNIQUE,
   password   VARCHAR(255) NOT NULL,
   address    VARCHAR(400) NOT NULL,
@@ -17,7 +17,7 @@ CREATE TABLE users (
 
 CREATE TABLE stores (
   id         INT AUTO_INCREMENT PRIMARY KEY,
-  name       VARCHAR(60)  NOT NULL UNIQUE,
+  name       VARCHAR(15)  NOT NULL UNIQUE,
   email      VARCHAR(100) NOT NULL UNIQUE,
   address    VARCHAR(400) NOT NULL,
   owner_id   INT DEFAULT NULL,
@@ -43,7 +43,7 @@ CREATE TABLE ratings (
 
 -- Admin user (password: Admin@1234)
 INSERT INTO users (name, email, password, address, role) VALUES
-('System Administrator', 'admin@storeranker.com', '$2b$10$mlubhA5H5t.zu8zRC2Gh0eclPiT6DP2rTXR6fk6KFHWSnc3lORsgu', '100 Admin Road, New York', 'admin');
+('Administrator', 'admin@storeranker.com', '$2b$10$mlubhA5H5t.zu8zRC2Gh0eclPiT6DP2rTXR6fk6KFHWSnc3lORsgu', '100 Admin Road, New York', 'admin');
 
 -- Store owners (password: Test@1234)
 INSERT INTO users (name, email, password, address, role) VALUES
